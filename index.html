@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>seit chat - realtime node socket.io chatapp</title>
+    <script defer src="http://localhost:8000/socket.io/socket.io.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="logo.png" type="image/x-icon" />
+</head>
+<body>
+    <nav>
+        <img class ="logo" src="logo.png" alt="seit chat logo" />
+        <h1>Welcome to Seit Chat</h1>
+    </nav>
+    <div class="container">
+        <!-- <div class="message right">Parth: Hello everyone!</div>
+        <div class="message left">Rohan: just doing!</div> -->
+    </div>
+    <div class="send">
+        <form action="#" id="send-container">
+            <input type="text" name="messageInp"id="messageInp" placeholder="Type your message here" autocomplete="off" />
+            <button class="btn" type="submit">Send</button>  
+        </form>
+    </div>
+    <script defer src="js/client.js"></script>
+</body>
+</html>
